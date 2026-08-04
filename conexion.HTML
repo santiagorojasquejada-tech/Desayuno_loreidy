@@ -1,0 +1,9 @@
+<?php
+$host = "localhost";
+$User = "root";
+$pass = "";
+$db = "cliente";
+$conexion = new mysqli($host , $User ,  $pass , $db);
+if(!$conexion){
+    echo "conexion fallida";
+} 
